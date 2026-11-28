@@ -1,17 +1,19 @@
 # Sta. Cruz Coffee Spot
 
-A fast, accessible cafe website built with Astro and designed for static deployment on Cloudflare Pages. The homepage introduces the cafe; the separate `/menu/` page lists every item and price.
+A static café website built with Astro for Cloudflare Pages. The homepage introduces the café, and the separate menu lists items and prices by category. Readers can browse the text menu without JavaScript.
 
 ## Run locally
 
-Use Node.js **24.19.0**, also pinned in `.node-version`. Open a terminal in this project:
+Install Node.js **24.19.0**, the version pinned in `.node-version`.
 
-```bash
+```sh
+git clone https://github.com/KelvinDeAsis/sta-cruz-coffee-spot.git
+cd sta-cruz-coffee-spot
 npm ci
 npm run dev
 ```
 
-Open **http://localhost:4321/**. Keep the terminal running; Ctrl+C stops it. `localhost` works only on this computer—it is not a public website address.
+Open `http://localhost:4321/`. Press Ctrl+C to stop the development server.
 
 To check and preview the production files, stop the development server first (this also avoids simultaneous Vite cache access on Windows):
 
