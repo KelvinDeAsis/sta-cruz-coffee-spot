@@ -1,5 +1,7 @@
 # Sta. Cruz Coffee Spot
 
+[Visit the live site](https://sta-cruz-coffee-spot.pages.dev/)
+
 A static café website built with Astro for Cloudflare Pages. The homepage introduces the café, and the separate menu lists items and prices by category. Readers can browse the text menu without JavaScript.
 
 ## Run locally
